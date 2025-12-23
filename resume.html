@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <link rel="stylesheet" href="resume.css"/>
+</head>
+<body>
+    <!---nav bar section --->
+    <nav class="navbar">
+        <div class="navbar_container">
+            <a href="index.html" id="navbar_logo"><b>Welcome</b></a>
+            <div class="navbar_toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="navbar_menu">
+                <li class="navbar_item"><a href="about.html" class="navbar_link">About</a></li>
+                <li class="navbar_item"><a href="certificate.html" class="navbar_link">Certificates</a></li>
+                <li class="navbar_item"><a href="skills.html" class="navbar_link">Skills</a></li>
+                <li class="navbar_item"><a href="contact.html" class="navbar_link">Contact</a></li>
+                <li class="navbar_btn" ><a href="resume.html">Resume</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="login-container">
+        <div class="login-box">
+            <h1>Log In </h1>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" required placeholder="Enter the username">
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required placeholder="Enter the password">
+                </div>
+                
+                <button type="submit" class="submit-btn">View Resume</button>
+
+                
+            </form>
+        </div>
+    </main>
+
+<footer class="footer">
+        <div class="footer_container">
+            <p>&copy; 2024 My Portfolio. All rights reserved.</p>
+        </div>
+</footer>
+    <script src="resume.js"></script>
+</body>
+</html> 
